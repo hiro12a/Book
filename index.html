@@ -8,7 +8,7 @@
     <script src="script.js" defer ></script>
 </head>
 <body>
-    <div class="Library">
+    <div class="library">
         <div class="header">Library</div>
         <div class="content">
             <form action="">
@@ -25,26 +25,32 @@
                     <input type="text" id="pages" name="pages">
                 </div>
                 <div class="form-item checkbox">
-                    <lable for="read">Did you read it?</lable>
+                    <label for="read">Did you read it?</lable>
                     <input type="checkbox" id="read" name="read">
                 </div>
                 <div class="form action">
-                    <button id="modal-submit" class="modal-submit">Add Book</button>
-                    <button id="modal-cancel" class="modal-cancel">Cancel</button>
+                    <!--Submit form-->
+                    <button type="submit" id="modal-submit" class="modal-submit">Add Book</button>
+                    <!--Cancel form-->
+                    <button type="button" id="modal-cancel" class="modal-cancel">Cancel</button>
                 </div>
             </form>
             <table>
-                <tr>
-                    <th>Title</th>
-                    <th>Author</th>
-                    <th>Pages</th>
-                    <th>Status</th>
-                </tr>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Pages</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <!--Javascript will insert rows here-->
+                <tbody id="library-body">
+
+                </tbody>
             </table>
         </div>
         <div class="footer">Copyright 2026</div>
     </div>
-
-    <script src="script.js"></script>
 </body>
 </html>
